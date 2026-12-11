@@ -21,7 +21,11 @@ I work in IT and I want a place that shows **what I can do**, not only a list of
 | **Arch Linux desde Cero** | Beginner | Done | [Notes](docs/arch-linux-from-scratch.md) · [Diagrams](docs/diagrams.md) · [configs](configs/) · [scripts](scripts/) |
 | More courses | | Planned | Added here as I finish them |
 
-Certificates go in [`certificates/`](certificates/) when I upload them.
+Certificates are in [`certificates/`](certificates/) and can be verified on the Hack4u website:
+
+- **Arch Linux desde Cero** (2026-12-11): [verify certificate 3207-4834-2217-2798](https://hack4u.io/certificate/3207-4834-2217-2798)
+
+[![Arch Linux desde Cero certificate](certificates/arch-linux-desde-cero.jpg)](https://hack4u.io/certificate/3207-4834-2217-2798)
 
 ## Arch Linux desde Cero: what I can do now
 

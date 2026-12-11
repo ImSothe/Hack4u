@@ -21,7 +21,11 @@ Trabajo en IT y quiero un sitio que muestre **lo que sé hacer**, no solo una li
 | **Arch Linux desde Cero** | Principiante | Hecho | [Apuntes](docs/arch-linux-desde-cero.md) · [Diagramas](docs/diagrams.md) · [configs](configs/) · [scripts](scripts/) |
 | Más cursos | | Previsto | Se añaden aquí al terminarlos |
 
-Los certificados irán en [`certificates/`](certificates/) cuando los suba.
+Los certificados están en [`certificates/`](certificates/) y se pueden verificar en la web de Hack4u:
+
+- **Arch Linux desde Cero** (11-12-2026): [verificar certificado 3207-4834-2217-2798](https://hack4u.io/certificate/3207-4834-2217-2798)
+
+[![Certificado Arch Linux desde Cero](certificates/arch-linux-desde-cero.jpg)](https://hack4u.io/certificate/3207-4834-2217-2798)
 
 ## Arch Linux desde Cero: lo que sé hacer ahora
 
