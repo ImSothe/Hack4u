@@ -1,6 +1,6 @@
 # Scripting en Bash: notes
 
-Course: *Scripting en Bash* (Hack4u). Lab: Arch Linux (zsh) in VMware, NAT network. 🇪🇸 [Versión en español](scripting-en-bash.md)
+Diagrams: [diagrams-bash.md](diagrams-bash.md). Course: *Scripting en Bash* (Hack4u). Lab: Arch Linux (zsh) in VMware, NAT network. 🇪🇸 [Versión en español](scripting-en-bash.md)
 
 > These notes combine what I **practised** in each lesson (taken from my command history) with a short summary of what the lesson covers.
 

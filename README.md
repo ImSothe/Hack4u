@@ -19,7 +19,7 @@ I work in IT and I want a place that shows **what I can do**, not only a list of
 | Course | Level | Status | Notes |
 |---|---|---|---|
 | **Arch Linux desde Cero** | Beginner | Done | [Notes](docs/arch-linux-from-scratch.md) · [Diagrams](docs/diagrams.md) · [configs](configs/) · [scripts](scripts/) |
-| **Scripting en Bash** | Intermediate | In progress | [Notes](docs/bash-scripting.md) · [scripts](scripts/bash/) |
+| **Scripting en Bash** | Intermediate | In progress | [Notes](docs/bash-scripting.md) · [Diagrams](docs/diagrams-bash.md) · [scripts](scripts/bash/) |
 | More courses | | Planned | Added here as I finish them |
 
 Certificates are in [`certificates/`](certificates/) and can be verified on the Hack4u website:

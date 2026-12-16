@@ -1,6 +1,6 @@
 # Scripting en Bash: apuntes
 
-Curso: *Scripting en Bash* (Hack4u). Laboratorio: Arch Linux (zsh) en VMware, red NAT. 🇬🇧 [English version](bash-scripting.md)
+Diagramas: [diagrams-bash.md](diagrams-bash.md). Curso: *Scripting en Bash* (Hack4u). Laboratorio: Arch Linux (zsh) en VMware, red NAT. 🇬🇧 [English version](bash-scripting.md)
 
 > Estos apuntes combinan lo que **practiqué** en cada clase (sacado de mi historial de comandos) con un resumen breve de lo que explica.
 
