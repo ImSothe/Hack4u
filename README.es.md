@@ -19,6 +19,7 @@ Trabajo en IT y quiero un sitio que muestre **lo que sé hacer**, no solo una li
 | Curso | Nivel | Estado | Notas |
 |---|---|---|---|
 | **Arch Linux desde Cero** | Principiante | Hecho | [Apuntes](docs/arch-linux-desde-cero.md) · [Diagramas](docs/diagrams.md) · [configs](configs/) · [scripts](scripts/) |
+| **Scripting en Bash** | Intermedio | En curso | [Apuntes](docs/scripting-en-bash.md) · [scripts](scripts/bash/) |
 | Más cursos | | Previsto | Se añaden aquí al terminarlos |
 
 Los certificados están en [`certificates/`](certificates/) y se pueden verificar en la web de Hack4u:
