@@ -4,7 +4,18 @@ Curso: *Scripting en Bash* (Hack4u). Laboratorio: Arch Linux (zsh) en VMware, re
 
 > Estos apuntes combinan lo que **practiqué** en cada clase (sacado de mi historial de comandos) con un resumen breve de lo que explica.
 
-## Clase 1: reconocimiento básico de un sistema y primer script (2026-12-16)
+## Clase 1: introducción, reconocimiento básico y primer script (2026-12-16)
+
+### Qué explicó la clase
+
+Es la introducción del curso, resumida con mis palabras:
+
+- **Qué es Bash:** el intérprete por defecto en casi todo Linux (servidores, contenedores, sistemas embebidos). Sirve para escribir comandos a mano y como lenguaje para automatizar tareas.
+- **Por qué importa en ciberseguridad:** casi siempre está disponible, aunque no haya Python ni tus herramientas. Con él se enumera un sistema, se automatiza lo repetitivo y se procesan salidas con `grep`, `awk` o `sed`.
+- **Interactivo vs scripting:** lo primero es teclear comandos; lo segundo, guardarlos en un fichero con lógica y condiciones. Aunque uses zsh a diario, los scripts se escriben en Bash por compatibilidad.
+- **Comprobar el shell:** `echo $SHELL`, `echo $BASH_VERSION` y `cat /etc/shells`.
+- **Adelanto:** un barrido de ping y `/dev/tcp`, que practiqué después.
+- **Alcance:** curso práctico, en consola y enfocado a ciberseguridad. Da por hecho que ya te mueves por el terminal; si no, el propio curso remite a Introducción a Linux.
 
 ### Qué practiqué
 

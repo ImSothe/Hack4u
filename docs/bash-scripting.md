@@ -4,7 +4,18 @@ Course: *Scripting en Bash* (Hack4u). Lab: Arch Linux (zsh) in VMware, NAT netwo
 
 > These notes combine what I **practised** in each lesson (taken from my command history) with a short summary of what the lesson covers.
 
-## Lesson 1: basic system reconnaissance and a first script (2026-12-16)
+## Lesson 1: introduction, basic reconnaissance and a first script (2026-12-16)
+
+### What the lesson covered
+
+The course introduction, summarised in my own words:
+
+- **What Bash is:** the default shell on almost every Linux system (servers, containers, embedded devices). It is both where you type commands and a language to automate tasks.
+- **Why it matters in cybersecurity:** it is almost always available, even when there is no Python or none of your tools. With it you can enumerate a system, automate repetitive work and process output with `grep`, `awk` or `sed`.
+- **Interactive vs scripting:** the first is typing commands by hand; the second is saving them in a file with logic and conditions. Even if you use zsh every day, scripts are written in Bash for compatibility.
+- **Checking the shell:** `echo $SHELL`, `echo $BASH_VERSION` and `cat /etc/shells`.
+- **Preview:** a ping sweep and `/dev/tcp`, which I practised afterwards.
+- **Scope:** a hands-on, console-only course focused on cybersecurity. It assumes you already move around the terminal; otherwise the course itself points to Introducción a Linux.
 
 ### What I practised
 
